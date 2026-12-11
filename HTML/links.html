@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Links</title>
+    </head>
+    <body>
+        <h1>Anchor elements</h1>
+        <p>The anchor <strong>"a"</strong> element creates hyperlinks by wrapping the text or HTML element you want to make clickable.</p>
+        <a>This is not a clickable link because only a was used and no href</a>
+        <p>- "a" creates an anchor element.<br>
+        - "href" specifies where the link should go.<br>
+        - Without href, the anchor doesn't have a destination and isn't clickable as a hyperlink.<br></p>
+        <a href="https://www.theodinproject.com/">This is the clickable link to The Odin Project</a>
+        <h1>Opening links in a new tab</h1>
+        <p>While href specifies the destination link, target specifies where the linked resource will be opened. If it is not present, then, by default, it will take on the _self value which opens the link in the current tab. To open the link in a new tab or window (depends on browser settings) you can set it to _blank</p>
+        <p><Strong>Use _self: When you want users to navigate within your website.<br>
+Use _blank: When you want users to visit an external website without leaving your page.<br>
+Remember: href = WHERE to go. target = WHERE to open it.</p></Strong>
+<h3>Remember:</h3>
+<p><Strong>
+- href = Where to go.<br>
+- target = Where to open.<br>
+- rel = Relationship/security information about the linked page.<br>
+- noreferrer = Don't share the referring page's URL.</Strong></p>
+        <h1>Absolute and relative links</h1>
+        <h2> Absolute Links</h2>
+        <p>Absolute links contain the complete URL (scheme + domain + path) and point to pages on other websites.
+
+Example: https://www.theodinproject.com/about</p>
+        <h2>Relative Links</h2>
+        <p>Relative links contain only the file path, without the domain, and point to other pages within the same website., basically used when the files are in the same directory/folder</p>
+        <p>This works because the index and about page are in the same directory. The ./ at the start means “the current directory”, so the path basically translates to “in the current directory, go to about.html”.</p>
+        <a href="https://www.theodinproject.com/about">About The Odin Project</a><br>
+
+  <a href="./index.html">Main Page</a>
+
+    </body>
+</html>
